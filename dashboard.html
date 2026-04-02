@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Monitriip</title>
+    <link rel="icon" href="/img/logo.png" type="image/png">
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+
+<body>
+    <!-- Botão para abrir a sidebar (pode ficar no header) -->
+    <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <img src="/img/logo.png" alt="Logo" class="sidebar-logo">
+        </div>
+
+        <nav class="sidebar-menu">
+            <button onclick="relatorio()" id="relatorios">📝 Relatórios</button>
+            <button onclick="acessarAdmin()" id="adminBtn">🛠️ Área Admin</button>
+            <button onclick="planilha()" id="planilha">📊 Planilha</button>
+            <button onclick="solicitacao()" id="solicitacao">✍️ Solicitações</button>
+            <button onclick="urnobo()" id="urnobo">☁️ Rastreamento</button>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <div class="avatar" id="userAvatar">U</div>
+                <div class="user-name" id="userName">USUARIO</div>
+            </div>
+
+            <button class="logout-btn" onclick="logout()">Sair</button>
+        </div>
+    </aside>
+
+    <main class="container">
+        <h2>Celulares em Viagem/Liberados</h2>
+        <div class="dashboard dashboard-small" id="dashboardViagem"></div>
+
+        <h2>Celulares por Bases</h2>
+        <div class="dashboard" id="dashboard"></div>
+    </main>
+
+    <div class="table-container">
+        <table class="cidade-table">
+            <thead>
+                <tr>
+                    <th>Cidade</th>
+                    <th>Celular</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaCidades">
+                <tr>
+                    <td colspan="2">Carregando...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="/js/dashboard.js"></script>
+    <footer class="foot">
+        <p><i>© 2026 Dashboard Monitriip - Todos os direitos reservados.</i></p>
+    </footer>
+</body>
+
+</html>

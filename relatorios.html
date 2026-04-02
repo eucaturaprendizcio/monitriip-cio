@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatórios Monitriip</title>
+    <link rel="stylesheet" href="css/relatorios.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/logo.png">
+</head>
+<body>
+
+  <a href="dashboard.html" class="btn-back">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        Voltar para Dashboard
+    </a>
+    <header>
+        <h1>Relatórios Monitriip</h1>
+        <p>Análise de dados em tempo real - ImportPy Urnobo</p>
+        <p><b>Período: Fevereiro/2026 - Março/2026</b></p>
+    </header>
+
+    <main class="container">
+        <nav class="nav-charts">
+            <button class="btn-chart active" onclick="showChart(0)">Taxa de Conectividade do Período</button>
+            <button class="btn-chart" onclick="showChart(1)">Classificação de Conectividade</button>
+            <button class="btn-chart" onclick="showChart(2)">Comparativo de Conectividade</button>
+            <button class="btn-chart" onclick="showChart(3)">Cenário Geral de Conexão</button>
+            <button class="btn-chart" onclick="showChart(4)">Análise de Envelhecimento da Conectividade</button>
+        </nav>
+
+        <div class="chart-display">
+            <div id="chart-container" class="fade">
+                </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dashboard Monitriip</p>
+    </footer>
+
+    <script src="js/relatorios.js"></script>
+</body>
+
+</html>
